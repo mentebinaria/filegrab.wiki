@@ -6,7 +6,7 @@ This is particularly useful for honeypots, malware analysis, auditing and so on.
 
 # Requirements
 
-- .NET Framework 2.0
+- .NET Framework 5.0
 - Internet connection (for FTP file uploading)
 
 # Monitoring
