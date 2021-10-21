@@ -41,16 +41,17 @@ win*.xml | All files beginning with "win" with an "xml" extension.
 Sales*200?.xls | Matches "Sales July 2001.xls", "Sales Aug 2002.xls" and "Sales March 2004.xls" but does not match "Sales Nov 1999.xls"
 MyReport.Doc | Matches only "MyReport.doc"
 
-As you may have noticed, you can not negate a normal rule. It is a limitation of FileSystemWatcher class. If you want to set a non-matching rule, please use a regular expression instead.
+As you may have noticed, you can not negate a normal rule. This is a limitation of FileSystemWatcher class. If you want to set a non-matching rule, please use a regular expression instead.
 
 ### Regular expression
+
 If you need a more advanced filename matching rule, you can set a [regular expression](https://docs.microsoft.com/en-us/dotnet/standard/base-types/regular-expressions) instead. Using it will significantly impact the overall performance as FileGrab will catch <b>all</b> file created in the monitored directory and match it against the regular expression. Examples:
 
 <table>
 <th>Matching rule</th>
 <th>Matching rule</th>
 <tr><td>^.*\.(exe|dll)$</td><td>All files with a "exe" or "dll" extension.</td></tr>
-<tr><td>settings[0-9]\..*$</td><td>Files beginning with "settings", followed by a digit, with any extesion.</td></tr>
+<tr><td>settings[0-9]\..*$</td><td>Files beginning with "settings", followed by a digit, with any extension.</td></tr>
 </table>
 
 Optionally, you can check the "Not" checkbox to negate it, so all <b>non-matching</b> filenames.
